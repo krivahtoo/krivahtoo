@@ -52,11 +52,11 @@
   <summary>:zap: Recent Github Activity</summary>
   
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#190](https://github.com/krivahtoo/stamon/issues/190) in [krivahtoo/stamon](https://github.com/krivahtoo/stamon)
-2. 🎉 Merged PR [#226](https://github.com/krivahtoo/stamon/pull/226) in [krivahtoo/stamon](https://github.com/krivahtoo/stamon)
-3. 🔒 Closed issue [#189](https://github.com/krivahtoo/stamon/issues/189) in [krivahtoo/stamon](https://github.com/krivahtoo/stamon)
-4. 🎉 Merged PR [#225](https://github.com/krivahtoo/stamon/pull/225) in [krivahtoo/stamon](https://github.com/krivahtoo/stamon)
-5. 🔒 Closed issue [#188](https://github.com/krivahtoo/stamon/issues/188) in [krivahtoo/stamon](https://github.com/krivahtoo/stamon)
+1. ❌ Closed PR [#23](https://github.com/krivahtoo/stamon/pull/23) in [krivahtoo/stamon](https://github.com/krivahtoo/stamon)
+2. 🔒 Closed issue [#190](https://github.com/krivahtoo/stamon/issues/190) in [krivahtoo/stamon](https://github.com/krivahtoo/stamon)
+3. 🎉 Merged PR [#226](https://github.com/krivahtoo/stamon/pull/226) in [krivahtoo/stamon](https://github.com/krivahtoo/stamon)
+4. 🔒 Closed issue [#189](https://github.com/krivahtoo/stamon/issues/189) in [krivahtoo/stamon](https://github.com/krivahtoo/stamon)
+5. 🎉 Merged PR [#225](https://github.com/krivahtoo/stamon/pull/225) in [krivahtoo/stamon](https://github.com/krivahtoo/stamon)
 <!--END_SECTION:activity-->
   
    [![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=krivahtoo&theme=tokyonight&date_format=M%20j%5B%2C%20Y%5D)](https://git.io/streak-stats)
