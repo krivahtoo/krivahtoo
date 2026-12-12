@@ -52,11 +52,11 @@
   <summary>:zap: Recent Github Activity</summary>
   
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#235](https://github.com/krivahtoo/stamon/issues/235) in [krivahtoo/stamon](https://github.com/krivahtoo/stamon)
-2. ❗ Opened issue [#234](https://github.com/krivahtoo/stamon/issues/234) in [krivahtoo/stamon](https://github.com/krivahtoo/stamon)
-3. 🔒 Closed issue [#191](https://github.com/krivahtoo/stamon/issues/191) in [krivahtoo/stamon](https://github.com/krivahtoo/stamon)
-4. 🎉 Merged PR [#230](https://github.com/krivahtoo/stamon/pull/230) in [krivahtoo/stamon](https://github.com/krivahtoo/stamon)
-5. 💪 Opened PR [#233](https://github.com/krivahtoo/stamon/pull/233) in [krivahtoo/stamon](https://github.com/krivahtoo/stamon)
+1. 🎉 Merged PR [#231](https://github.com/krivahtoo/stamon/pull/231) in [krivahtoo/stamon](https://github.com/krivahtoo/stamon)
+2. 🔒 Closed issue [#192](https://github.com/krivahtoo/stamon/issues/192) in [krivahtoo/stamon](https://github.com/krivahtoo/stamon)
+3. ❗ Opened issue [#235](https://github.com/krivahtoo/stamon/issues/235) in [krivahtoo/stamon](https://github.com/krivahtoo/stamon)
+4. ❗ Opened issue [#234](https://github.com/krivahtoo/stamon/issues/234) in [krivahtoo/stamon](https://github.com/krivahtoo/stamon)
+5. 🔒 Closed issue [#191](https://github.com/krivahtoo/stamon/issues/191) in [krivahtoo/stamon](https://github.com/krivahtoo/stamon)
 <!--END_SECTION:activity-->
   
    [![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=krivahtoo&theme=tokyonight&date_format=M%20j%5B%2C%20Y%5D)](https://git.io/streak-stats)
